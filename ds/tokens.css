@@ -1,0 +1,289 @@
+/* Bau-Haus Cerveteri · Design System v2 · 2026-11-07. Sorgente: design-system.md. */
+:root {
+  /* Primitivi · colori */
+  --brand-50: #E6F7FD;
+  --brand-100: #B0E6F8;
+  --brand-200: #8ADAF4;
+  --brand-300: #54C9F0;
+  --brand-400: #33BFED;
+  --brand-500: #00AFE8;
+  --brand-600: #009FD3;
+  --brand-700: #007CA5;
+  --brand-800: #006080;
+  --brand-900: #004A61;
+  --accent-50: #FEE6E6;
+  --accent-100: #FCB2B2;
+  --accent-200: #FB8C8D;
+  --accent-300: #F95859;
+  --accent-400: #F83839;
+  --accent-500: #F60607;
+  --accent-600: #E00506;
+  --accent-700: #AF0405;
+  --accent-800: #870304;
+  --accent-900: #670303;
+  --grey-50: #EFEFEF;
+  --grey-100: #CECECE;
+  --grey-200: #B7B7B7;
+  --grey-300: #969696;
+  --grey-400: #818181;
+  --grey-500: #626262;
+  --grey-600: #595959;
+  --grey-700: #464646;
+  --grey-800: #363636;
+  --grey-900: #151515;
+  --yellow-50: #FFFBE6;
+  --yellow-100: #FFF2B0;
+  --yellow-200: #FFEC8A;
+  --yellow-300: #FEE355;
+  --yellow-400: #FEDD34;
+  --yellow-500: #FED501;
+  --yellow-600: #E7C201;
+  --yellow-700: #B49701;
+  --yellow-800: #8C7501;
+  --yellow-900: #6B5900;
+  --green-50: #EFF8EC;
+  --green-100: #CEEBC5;
+  --green-200: #B6E1A9;
+  --green-300: #95D382;
+  --green-400: #81CA69;
+  --green-500: #61BD44;
+  --green-600: #58AC3E;
+  --green-700: #458630;
+  --green-800: #356825;
+  --green-900: #294F1D;
+  --red-50: #F8ECED;
+  --red-100: #EBC5C6;
+  --red-200: #E1A9AA;
+  --red-300: #D38283;
+  --red-400: #CA696B;
+  --red-500: #BD4446;
+  --red-600: #AC3E40;
+  --red-700: #863032;
+  --red-800: #682527;
+  --red-900: #4F1D1D;
+  --white: #FFFFFF;
+  --black: #000000;
+
+  /* Primitivi · font */
+  --font-display: 'BBH Hegarty', 'Arial Black', sans-serif;
+  --font-text: 'Google Sans', system-ui, sans-serif;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+
+  /* Primitivi · scala tipografica (Major Third 1.25, base 16) */
+  --fs-display-1: clamp(3rem, 2.6982rem + 1.2381vw, 3.8125rem); /* 48px a 390 → 61px a 1440 */
+  --fs-display-2: clamp(2.5rem, 2.2911rem + 0.8571vw, 3.0625rem); /* 40px a 390 → 49px a 1440 */
+  --fs-h1: clamp(2.0625rem, 1.9232rem + 0.5714vw, 2.4375rem); /* 33px a 390 → 39px a 1440 */
+  --fs-h2: clamp(1.75rem, 1.6804rem + 0.2857vw, 1.9375rem); /* 28px a 390 → 31px a 1440 */
+  --fs-h3: clamp(1.5rem, 1.4768rem + 0.0952vw, 1.5625rem); /* 24px a 390 → 25px a 1440 */
+  --fs-h4: clamp(1.1875rem, 1.1643rem + 0.0952vw, 1.25rem); /* 19px a 390 → 20px a 1440 */
+  --fs-body: 1rem; /* 16px */
+  --fs-small: 0.8125rem; /* 13px */
+  --fs-xs: 0.625rem; /* 10px */
+  --lh-display: 1.1;
+  --lh-heading: 1.2;
+  --lh-h4: 1.3;
+  --lh-body: 1.5;
+
+  /* Primitivi · spacing (multipli di 8) */
+  --space-1: 0.5rem; /* 8px */
+  --space-2: 1rem; /* 16px */
+  --space-3: 1.5rem; /* 24px */
+  --space-4: 2rem; /* 32px */
+  --space-5: 2.5rem; /* 40px */
+  --space-6: 3rem; /* 48px */
+  --space-8: 4rem; /* 64px */
+  --space-10: 5rem; /* 80px */
+  --space-12: 6rem; /* 96px */
+  --space-16: 8rem; /* 128px */
+
+  /* Semantici · spacing (mobile; desktop nelle media query sotto) */
+  --space-section-y: var(--space-8);   /* sezione: 64 mobile, 96 desktop */
+  --space-section-head: var(--space-4); /* intestazione → contenuto: 32 mobile, 48 desktop */
+  --space-eyebrow: var(--space-1);      /* occhiello → titolo: 8 */
+  --space-title-text: var(--space-2);   /* titolo → paragrafo: 16 (24 sotto i Display) */
+  --space-title-text-display: var(--space-3);
+  --space-paragraph: var(--space-3);    /* paragrafo → paragrafo: 24 */
+  --space-text-actions: var(--space-4); /* testo → bottoni: 32 (40 sotto i Display) */
+  --space-text-actions-display: var(--space-5);
+  --space-actions-gap: var(--space-2);  /* bottone ↔ bottone: 16 */
+  --space-card-padding: var(--space-3); /* 24 mobile, 32 desktop */
+  --space-grid-gap: var(--space-2);     /* 16 mobile, 24 desktop */
+  --page-margin: var(--space-2);        /* 16 mobile, 32 tablet, 64 desktop */
+  --content-max: 82rem;                 /* 1312px */
+
+  /* Primitivi · raggi */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Semantici · colori */
+  --text-heading: var(--grey-900); /* Titoli */
+  --text-body: var(--grey-600); /* Paragrafi, solo su bianco */
+  --text-body-on-tint: var(--grey-700); /* Paragrafi su fondi colorati 50 */
+  --text-inverse: var(--white); /* Testo su fondi scuri */
+  --text-accent: var(--accent-700); /* Testo in evidenza, solo su bianco */
+  --text-disabled: var(--grey-500); /* Elementi disabilitati (esenti) */
+  --bg-page: var(--white); /* Fondo pagina */
+  --bg-surface-warm: var(--accent-50); /* Superfici e fondi caldi */
+  --bg-surface-cool: var(--brand-50); /* Superfici e fondi freddi */
+  --bg-surface-neutral: var(--grey-50); /* Superfici neutre */
+  --bg-inverse: var(--grey-900); /* Fasce scure */
+  --bg-inverse-brand: var(--brand-900); /* Fasce scure brand */
+  --border-subtle: var(--grey-100); /* Divisori decorativi */
+  --border-default: var(--grey-400); /* Bordi di input e controlli (≥3:1) */
+  --border-strong: var(--grey-900); /* Bordo bottone secondario */
+  --link: var(--brand-800); /* Link su bianco */
+  --link-hover: var(--brand-900); /* Link hover su bianco */
+  --link-on-tint: var(--brand-900); /* Link su fondi 50 */
+  --link-on-tint-hover: var(--grey-900); /* Link hover su fondi 50 */
+  --link-inverse: var(--white); /* Link su fondi scuri */
+  --link-inverse-hover: var(--brand-100); /* Link hover su fondi scuri */
+  --focus: var(--brand-900); /* Anello di focus su fondi chiari */
+  --focus-inverse: var(--white); /* Anello di focus su fondi scuri */
+  --error-bg: var(--red-50); /* Errore: fondo */
+  --error-border: var(--red-500); /* Errore: bordo e icona */
+  --error-text: var(--red-800); /* Errore: testo */
+  --success-bg: var(--green-50); /* Successo: fondo */
+  --success-border: var(--green-700); /* Successo: bordo e icona */
+  --success-text: var(--green-900); /* Successo: testo */
+  --warning-bg: var(--yellow-50); /* Avviso: fondo */
+  --warning-border: var(--yellow-800); /* Avviso: bordo e icona */
+  --warning-text: var(--grey-900); /* Avviso: testo */
+  --info-bg: var(--brand-50); /* Info: fondo */
+  --info-border: var(--brand-800); /* Info: bordo e icona */
+  --info-text: var(--brand-900); /* Info: testo */
+
+  /* Semantici · raggi */
+  --radius-button: var(--radius-pill);
+  --radius-card: var(--radius-md);
+  --radius-image: var(--radius-lg);
+  --radius-input: var(--radius-sm);
+
+  /* Bottoni */
+  --btn-primary-default-bg: var(--brand-300);
+  --btn-primary-default-text: var(--grey-900);
+  --btn-primary-hover-bg: var(--brand-200);
+  --btn-primary-hover-text: var(--grey-900);
+  --btn-primary-pressed-bg: var(--brand-100);
+  --btn-primary-pressed-text: var(--grey-900);
+  --btn-primary-disabled-bg: var(--grey-100);
+  --btn-primary-disabled-text: var(--grey-500);
+  --btn-primary-alt-default-bg: var(--white);
+  --btn-primary-alt-default-text: var(--brand-900);
+  --btn-primary-alt-hover-bg: var(--brand-50);
+  --btn-primary-alt-hover-text: var(--brand-900);
+  --btn-primary-alt-pressed-bg: var(--brand-100);
+  --btn-primary-alt-pressed-text: var(--brand-900);
+  --btn-primary-alt-disabled-bg: var(--grey-800);
+  --btn-primary-alt-disabled-text: var(--grey-400);
+  --btn-secondary-default-bg: transparent;
+  --btn-secondary-default-text: var(--grey-900);
+  --btn-secondary-default-border: var(--grey-900);
+  --btn-secondary-hover-bg: var(--grey-50);
+  --btn-secondary-hover-text: var(--grey-900);
+  --btn-secondary-hover-border: var(--grey-900);
+  --btn-secondary-pressed-bg: var(--grey-100);
+  --btn-secondary-pressed-text: var(--grey-900);
+  --btn-secondary-pressed-border: var(--grey-900);
+  --btn-secondary-disabled-bg: transparent;
+  --btn-secondary-disabled-text: var(--grey-500);
+  --btn-secondary-disabled-border: var(--grey-300);
+  --btn-secondary-alt-default-bg: transparent;
+  --btn-secondary-alt-default-text: var(--white);
+  --btn-secondary-alt-default-border: var(--white);
+  --btn-secondary-alt-hover-bg: var(--white);
+  --btn-secondary-alt-hover-text: var(--grey-900);
+  --btn-secondary-alt-hover-border: var(--white);
+  --btn-secondary-alt-pressed-bg: var(--brand-100);
+  --btn-secondary-alt-pressed-text: var(--grey-900);
+  --btn-secondary-alt-pressed-border: var(--brand-100);
+  --btn-secondary-alt-disabled-bg: transparent;
+  --btn-secondary-alt-disabled-text: var(--grey-400);
+  --btn-secondary-alt-disabled-border: var(--grey-500);
+  --btn-link-default-bg: transparent;
+  --btn-link-default-text: var(--brand-800);
+  --btn-link-hover-bg: transparent;
+  --btn-link-hover-text: var(--brand-900);
+  --btn-link-pressed-bg: transparent;
+  --btn-link-pressed-text: var(--grey-900);
+  --btn-link-disabled-bg: transparent;
+  --btn-link-disabled-text: var(--grey-500);
+  --btn-link-alt-default-bg: transparent;
+  --btn-link-alt-default-text: var(--white);
+  --btn-link-alt-hover-bg: transparent;
+  --btn-link-alt-hover-text: var(--brand-100);
+  --btn-link-alt-pressed-bg: transparent;
+  --btn-link-alt-pressed-text: var(--brand-200);
+  --btn-link-alt-disabled-bg: transparent;
+  --btn-link-alt-disabled-text: var(--grey-400);
+
+  /* Legacy: alias per la home attuale (sito/home). Da rimuovere dopo il refactor. */
+  --primario-50: var(--brand-50);
+  --primario-100: var(--brand-100);
+  --primario-200: var(--brand-200);
+  --primario-300: var(--brand-300);
+  --primario-400: var(--brand-400);
+  --primario-500: var(--brand-500);
+  --primario-600: var(--brand-600);
+  --primario-700: var(--brand-700);
+  --primario-800: var(--brand-800);
+  --primario-900: var(--brand-900);
+  --accento-50: var(--accent-50);
+  --accento-100: var(--accent-100);
+  --accento-200: var(--accent-200);
+  --accento-300: var(--accent-300);
+  --accento-400: var(--accent-400);
+  --accento-500: var(--accent-500);
+  --accento-600: var(--accent-600);
+  --accento-700: var(--accent-700);
+  --accento-800: var(--accent-800);
+  --accento-900: var(--accent-900);
+  --grigio-50: var(--grey-50);
+  --grigio-100: var(--grey-100);
+  --grigio-200: var(--grey-200);
+  --grigio-300: var(--grey-300);
+  --grigio-400: var(--grey-400);
+  --grigio-500: var(--grey-500);
+  --grigio-600: var(--grey-600);
+  --grigio-700: var(--grey-700);
+  --grigio-800: var(--grey-800);
+  --grigio-900: var(--grey-900);
+  --bianco: var(--white);
+  --bg: var(--bg-page);
+  --surface: var(--white);
+  --text: var(--text-heading);
+  --text-muted: var(--text-body);
+  --border: var(--border-subtle);
+  --focus-ring: 2px solid var(--focus);
+  --font-titoli: var(--font-display);
+  --font-testo: var(--font-text);
+  --lh: var(--lh-heading);
+  --lh-p: var(--lh-body);
+  --ls-titoli: 0;
+  --fs-n2: var(--fs-xs);
+  --fs-n1: var(--fs-small);
+  --fs-0: var(--fs-body);
+  --fs-1: var(--fs-h4);
+  --fs-2: var(--fs-h3);
+  --fs-3: var(--fs-h2);
+  --fs-4: var(--fs-h1);
+  --fs-5: var(--fs-display-2);
+  --fs-6: var(--fs-display-1);
+  --section-y: var(--space-section-y);
+  --radius-bottoni: var(--radius-button);
+  --radius-immagini: var(--radius-image);
+  --btn-primario-default-bg: var(--btn-primary-default-bg);
+  --btn-primario-default-text: var(--btn-primary-default-text);
+  --btn-primario-hover-bg: var(--btn-primary-hover-bg);
+  --btn-primario-hover-text: var(--btn-primary-hover-text);
+  --btn-primario-pressed-bg: var(--btn-primary-pressed-bg);
+  --btn-primario-pressed-text: var(--btn-primary-pressed-text);
+  --btn-primario-disabled-bg: var(--btn-primary-disabled-bg);
+  --btn-primario-disabled-text: var(--btn-primary-disabled-text);
+}
+@media (min-width: 768px) { :root { --page-margin: var(--space-4); } }
+@media (min-width: 1024px) { :root { --space-section-y: var(--space-12); --space-section-head: var(--space-6); --space-card-padding: var(--space-4); --space-grid-gap: var(--space-3); --page-margin: var(--space-8); } }

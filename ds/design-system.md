@@ -6,10 +6,11 @@ File generati: `tokens.json`, `tokens.css`, `base.css`, `report-contrasti.md`. V
 ## Progetto
 nome_progetto: Bau-Haus Cerveteri
 brief: 01-brief/brief-sito.md
+reference: 06-design/reference/references.md (Woonpact, Peri, PiFi, Voldog, Barkly)
 base_sito: 06-design/sito/home (la versione in ds/pagine non si usa)
 
 ## Direzione visiva
-direzione_visiva: giocoso ma pulito e professionale; titoli grandi e decisi; focus sul B&B; hero foto a tutto campo con angoli arrotondati; pochi sfondi colorati
+direzione_visiva: giocoso ma pulito e professionale; titoli grandi e decisi; focus sul B&B; hero foto a tutto campo con angoli arrotondati in stile PiFi; pochi sfondi colorati
 
 ## Accessibilità
 livello: WCAG 2.2 AAA

@@ -8,8 +8,9 @@
   <title>Bau-Haus Cerveteri · Una vacanza nel verde a misura di zampa</title>
   <meta name="description"
     content="Una casa totalmente dog oriented nella campagna cerite, con 1.000 mq di prato recintato ad uso esclusivo e bau-piscina riservata.">
-  <link rel="preload" href="assets/fonts/bowlby-one-sc-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&amp;family=Google+Sans+Flex:wght@400;600;700&amp;display=swap">
   <script>
     (function () {
       var d = document.documentElement;
@@ -35,7 +36,7 @@
   <!-- HEADER -->
   <header class="header">
     <div class="header__bar">
-      <a class="header__logo" href="#inizio" aria-label="Bau-Haus Cerveteri, inizio pagina">
+      <a class="header__logo" href="#above" aria-label="Bau-Haus Cerveteri, inizio pagina">
         <img src="assets/img/logo.svg" alt="Bau-Haus" width="197" height="29">
       </a>
       <nav class="header__nav" aria-label="Principale">
@@ -79,7 +80,7 @@
   <main id="contenuto">
 
     <!-- HERO -->
-    <section class="hero theme-light" id="inizio" aria-labelledby="hero-title">
+    <section class="hero theme-light" id="above" aria-labelledby="hero-title">
       <div class="hero__stage">
         <h1 class="hero__title" id="hero-title">
           <span class="hero__word" style="--l:0;--m:0"><span>Una</span></span>
@@ -309,7 +310,7 @@
         </figure>
 
         <div class="hero__aside">
-          <p class="hero__text">Una casa totalmente <strong>dog oriented</strong>, nella campagna cerite, con 1.000 mq
+          <p class="hero__text text-lines" data-delay="2">Una casa totalmente <strong>dog oriented</strong>, nella campagna cerite, con 1.000 mq
             di prato recintato ad uso esclusivo.</p>
 
           <div class="hero__actions">
@@ -411,43 +412,47 @@
               <span class="photo-card__name">Lo sguardo fino al mare</span>
             </li>
           </ul>
-          <p class="structure__note">Foto dimostrative</p>
+          <div class="structure__nav">
+            <button class="round-link structure__prev" type="button" aria-label="Foto precedente" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+            <p class="structure__note">Foto dimostrative</p>
+            <button class="round-link structure__next" type="button" aria-label="Foto successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+          </div>
         </div>
       </div>
 
       <div class="structure__details container">
-        <p class="structure__description reveal">Sotto la veranda in legno si può fare colazione lentamente, leggere un
+        <p class="structure__description text-lines">Sotto la veranda in legno si può fare colazione lentamente, leggere un
           libro o guardare il tramonto: dal patio lo sguardo corre fino al mare.</p>
-        <ul class="benefits" aria-label="Cosa troverai">
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+        <ul class="benefits rise-list" aria-label="Cosa troverai">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M3 10l9-6 9 6M5 10v10M19 10v10M3 20h18M9 20v-6h6v6" />
             </svg>Veranda privata arredata</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M5 10h14a7 7 0 0 1-14 0ZM8 21l2-4M16 21l-2-4M9 3c0 1.5 1 1.5 1 3M14 3c0 1.5 1 1.5 1 3" />
             </svg>Barbecue in muratura</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M3 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0M8 15V6a2 2 0 0 1 4 0M14 15V6a2 2 0 0 1 4 0M8 10h6" />
             </svg>Bau-piscina riservata</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path
                 d="M3 3 L21 3 L21 21 L3 21 Z M9 17 L9 7 L13 7 C14.66 7 16 8.34 16 10 C16 11.66 14.66 13 13 13 L9 13" />
             </svg>Parcheggio coperto</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9" />
             </svg>Aria condizionata</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M2 9a14 14 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01" />
             </svg>TV e Wi-Fi</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5ZM17 11h2a2 2 0 0 1 0 4h-2M9 3v3M13 3v3" />
             </svg>Macchina da caffè a cialde</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M3 5h18v14H3ZM15 5v14M6 9h6v6H6ZM18 9v.01M18 13v.01" />
             </svg>Microonde e phon</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M3 19V6M3 14h18v5M21 14v-1a3 3 0 0 0-3-3h-8v4M5.5 10.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0" />
             </svg>Biancheria da letto e da bagno</li>
-          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
               <path
                 d="M12 13c-3 0-5 3-5 5 0 1.5 1.5 2 2.5 2s1.5-.5 2.5-.5 1.5.5 2.5.5 2.5-.5 2.5-2c0-2-2-5-5-5ZM4.4 10a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M7.9 6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M12.9 6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M16.4 10a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0" />
             </svg>Necessaire per la cura del cane</li>
@@ -460,51 +465,40 @@
       <div class="services__pin">
         <div class="services__stage container">
           <div class="services__intro">
-            <p class="eyebrow">Servizi pet oriented</p>
+            <p class="eyebrow text-lines">Servizi pet oriented</p>
             <h2 class="services__title" id="services-title">Tutto pensato per voi e per loro</h2>
-            <p class="services__lead"> Voi portate il vostro amico fidato, al resto pensiamo noi, con servizi concreti
+            <p class="services__lead text-lines" data-delay="0.3"> Voi portate il vostro amico fidato, al resto pensiamo noi, con servizi concreti
               per una vacanza più leggera.</p>
-            <p class="services__counter" aria-hidden="true"><span class="services__current">01</span> / 04</p>
+            <div class="services__nav">
+              <button class="round-link services__prev" type="button" aria-label="Servizio precedente" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+              <p class="services__counter" aria-hidden="true"><span class="services__current">01</span> / 04</p>
+              <button class="round-link services__next" type="button" aria-label="Servizio successivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+            </div>
           </div>
           <ol class="deck">
             <li class="deck__card deck__card--1 theme-dark">
-              <svg class="deck__icon" viewBox="0 0 120 120" aria-hidden="true">
-                <path d="M18 74h84v6a24 24 0 0 1-24 24H42a24 24 0 0 1-24-24ZM30 74c4-14 18-22 30-22s26 8 30 22" />
-                <path d="M44 40c0-6 6-6 6-12M60 40c0-6 6-6 6-12M76 40c0-6 6-6 6-12" />
-              </svg>
+              <img class="deck__icon" src="assets/img/corredo.svg" alt="" width="245" height="197">
               <h3 class="deck__name">Corredo incluso</h3>
               <p class="deck__text">Ciotole, cuscini, spazzole, salviette, bustine igieniche e biancheria dedicata. La
                 valigia del vostro cane è già qua.</p>
               <span class="deck__number">(01)</span>
             </li>
             <li class="deck__card deck__card--2 surface-red">
-              <svg class="deck__icon" viewBox="0 0 120 120" aria-hidden="true">
-                <path
-                  d="M10 84c10-10 20-10 30 0s20 10 30 0 20-10 30 0 10 6 10 6M10 100c10-10 20-10 30 0s20 10 30 0 20-10 30 0" />
-                <path d="M38 70V30a10 10 0 0 1 20 0M72 70V30a10 10 0 0 1 20 0M38 44h34M38 58h34" />
-              </svg>
+              <img class="deck__icon" src="assets/img/bau-pool.svg" alt="" width="276" height="196">
               <h3 class="deck__name">Bau-piscina riservata</h3>
               <p class="deck__text">Piccola piscina per rinfrescare il vostro cane in giardino senza doversi
                 allontanare.</p>
               <span class="deck__number">(02)</span>
             </li>
             <li class="deck__card deck__card--3 surface-blue">
-              <svg class="deck__icon" viewBox="0 0 120 120" aria-hidden="true">
-                <path d="M48 16h24v32h32v24H72v32H48V72H16V48h32Z" />
-              </svg>
+              <img class="deck__icon" src="assets/img/vet.svg" alt="" width="236" height="197">
               <h3 class="deck__name">Veterinario H24</h3>
               <p class="deck__text">Uno studio veterinario a Cerveteri è raggiungibile in pochi minuti. Le
                 informazioni vi aspettano all'arrivo</p>
               <span class="deck__number">(03)</span>
             </li>
             <li class="deck__card deck__card--4 theme-dark">
-              <svg class="deck__icon" viewBox="0 0 120 120" aria-hidden="true">
-                <path d="M60 66c-15 0-25 15-25 25 0 8 7 10 12 10s8-3 13-3 8 3 13 3 12-2 12-10c0-10-10-25-25-25Z" />
-                <circle cx="26" cy="52" r="9" />
-                <circle cx="44" cy="30" r="9" />
-                <circle cx="76" cy="30" r="9" />
-                <circle cx="94" cy="52" r="9" />
-              </svg>
+              <img class="deck__icon" src="assets/img/dog-sitting.svg" alt="" width="250" height="198">
               <h3 class="deck__name">Dog sitting</h3>
               <p class="deck__text">Su prenotazione, con supplemento e soggetto a disponibilità: qualche ora in città
                 lasciando il vostro compagno di viaggio al sicuro</p>
@@ -519,16 +513,16 @@
     <section class="sizes panel theme-light" id="taglie" aria-labelledby="sizes-title">
       <div class="sizes__inner container">
         <div class="sizes__text">
-          <p class="eyebrow">Nessun limite di taglia</p>
+          <p class="eyebrow text-lines">Nessun limite di taglia</p>
           <h2 class="sizes__title" id="sizes-title">
             <span class="sizes__word sizes__word--s">Piccoli</span><span class="visually-hidden">, </span>
             <span class="sizes__word sizes__word--m">medi</span><span class="visually-hidden">, </span>
             <span class="sizes__word sizes__word--l">grandi</span><span class="visually-hidden">. Benvenuti.</span>
           </h2>
-          <p class="sizes__description">I nostri ambienti sono luminosi, spaziosi e confortevoli, adatti ad ogni taglia
+          <p class="sizes__description text-lines" data-delay="1.2">I nostri ambienti sono luminosi, spaziosi e confortevoli, adatti ad ogni taglia
             ed età.</p>
-          <a class="button" href="#disponibilita">Verifica disponibilità</a>
-          <p class="sizes__note">Non posiamo divieti, né supplementi, ma ci affidiamo al buon senso e al rispetto
+          <a class="button reveal" href="#disponibilita" style="--d:1.4s">Verifica disponibilità</a>
+          <p class="sizes__note text-lines" data-delay="1.5">Non posiamo divieti, né supplementi, ma ci affidiamo al buon senso e al rispetto
             recuproco. Per sentirsi a casa responsabilmente.</p>
         </div>
         <div class="sizes__visual" aria-hidden="true">
@@ -695,9 +689,9 @@
     <!-- INTORNO A NOI -->
     <section class="places panel theme-light" id="attivita" aria-labelledby="places-title">
       <div class="places__head container">
-        <p class="eyebrow">Intorno a noi</p>
+        <p class="eyebrow text-lines">Intorno a noi</p>
         <h2 class="places__title" id="places-title">Mare, natura, trekking e cultura</h2>
-        <p class="places__lead">
+        <p class="places__lead text-lines" data-delay="0.3">
           La filosofia pet oriented va oltre gli spazi domestici e diventa un'esperienza da condividere con il proprio
           cane: giornate al mare,
           passeggiate nei boschi e occasioni per scoprire il territorio e la sua cultura.</p>
@@ -789,15 +783,16 @@
       <div class="about__inner container">
         <figure class="about__photo reveal">
           <span class="about__placeholder" role="img" aria-label="Foto di chi vi accoglie da inserire"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h7l3-5h12l3 5h7v22H8z"/><circle cx="24" cy="26" r="7"/></svg><span>Foto da inserire</span></span>
+          <img class="about__badge reveal" src="assets/img/inland-discovery-480.png" alt="Inland Discovery" width="480" height="456" loading="lazy" style="--d:0.5s">
         </figure>
         <div class="about__body">
-          <p class="eyebrow reveal">Chi vi accoglie</p>
+          <p class="eyebrow text-lines">Chi vi accoglie</p>
           <h2 class="about__title" id="about-title">Una casa con una storia</h2>
-          <p class="about__text reveal">L'idea di una struttura pet oriented nasce sopratutto dalle necessità sperimentate
+          <p class="about__text text-lines" data-delay="0.3">L'idea di una struttura pet oriented nasce sopratutto dalle necessità sperimentate
             in prima persona viaggiando con cani. Abbiamo voluto creare uno spazio in cui il cane è considerato a tutti
             gli effetti un viaggiatore e, come tale, le sue necessità. In questo progetto abbiamo investito tempo e cuore,
             impegno e fatica, ma siamo orgogliose di poter offrire un luogo che regalerà bei ricordi!</p>
-          <p class="about__text reveal">Elisa Vi accoglierà in struttura, vive nella stessa proprietà e a lei potrete
+          <p class="about__text text-lines" data-delay="0.45">Elisa Vi accoglierà in struttura, vive nella stessa proprietà e a lei potrete
             rivolgervi per qualisiasi necessità. Veronica si occuperà delle prenotazioni e in qualità di Guida Ambientale
             Escursionistica potrà consigliarvi sulle attività nei dintorni. Betty e J vi accoglieranno scondinzolando e il
             nostro territorio vi abbraccerà.</p>
@@ -810,7 +805,7 @@
       <div class="container">
         <div class="info__head">
           <h2 class="info__title" id="info-title">Info utili</h2>
-          <p class="info__lead reveal">Quello che c'è intorno, cosa fare e cosa è incluso quando restate più a lungo.
+          <p class="info__lead text-lines" data-delay="0.3">Quello che c'è intorno, cosa fare e cosa è incluso quando restate più a lungo.
           </p>
         </div>
         <ul class="fan">
@@ -870,21 +865,21 @@
       <div class="availability__inner container">
         <div class="availability__intro">
           <h2 class="availability__title" id="availability-title">La vostra vacanza comincia da una telefonata</h2>
-          <p class="availability__lead reveal">Scegli il periodo del tuo soggiorno in base alle disponibilità e prenota
+          <p class="availability__lead text-lines" data-delay="0.3">Scegli il periodo del tuo soggiorno in base alle disponibilità e prenota
           </p>
-          <div class="availability__actions reveal">
-            <a class="button" href="tel:[TELEFONO]">Chiama</a>
+          <div class="availability__actions reveal" style="--d:0.4s">
+            <a class="button" href="tel:[TELEFONO]">Prenota il tuo soggiorno</a>
             <a class="button button--outline" href="https://wa.me/[NUMERO WHATSAPP]">Scrivici su WhatsApp</a>
           </div>
-          <p class="availability__hours reveal">Rispondiamo dalle 9:00 alle 21:00 · su WhatsApp entro le 21:00</p>
-          <ul class="availability__guarantees" aria-label="Garanzie di prenotazione">
-            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <p class="availability__hours text-lines" data-delay="0.5">Rispondiamo dalle 9:00 alle 21:00 · su WhatsApp entro le 21:00</p>
+          <ul class="availability__guarantees rise-list" data-delay="0.6" aria-label="Garanzie di prenotazione">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M5 12.5l4.5 4.5L19 7.5" />
               </svg>Pagamento in loco</li>
           </ul>
         </div>
 
-        <div class="calendar theme-light reveal" data-year="2026" data-month="10">
+        <div class="calendar theme-light reveal" style="--d:0.2s" data-year="2026" data-month="10">
           <div class="calendar__head">
             <button class="calendar__nav" type="button" aria-label="Mese precedente" disabled><svg viewBox="0 0 24 24"
                 aria-hidden="true">
@@ -912,46 +907,46 @@
       <div class="faq__inner container">
         <h2 class="faq__title" id="faq-title">Domande frequenti</h2>
         <div class="faq__list">
-          <details class="faq__item reveal" name="faq" open>
+          <details class="faq__item" name="faq" open>
             <summary>
-              <h3>Quali sono le regole per i cani?</h3><span class="faq__icon" aria-hidden="true"></span>
+              <h3 class="text-lines" data-delay="0.00">Quali sono le regole per i cani?</h3><span class="faq__icon" aria-hidden="true"></span>
             </summary>
             <p>Sono ammessi cani di tutte le taglie e di tutte le età senza supplemento. Non imponiamo regole se non
               quelle dettate dal buon senso e del rispetto per la struttura che vi ospita. All'interno del Bau-haus
               troverete il decalogo del buon vivere.</p>
           </details>
-          <details class="faq__item reveal" name="faq">
+          <details class="faq__item" name="faq">
             <summary>
-              <h3>Come si prenota e come si paga?</h3><span class="faq__icon" aria-hidden="true"></span>
+              <h3 class="text-lines" data-delay="0.08">Come si prenota e come si paga?</h3><span class="faq__icon" aria-hidden="true"></span>
             </summary>
             <p>Si prenota per telefono: e il pagamento avviene in loco.</p>
           </details>
-          <details class="faq__item reveal" name="faq">
+          <details class="faq__item" name="faq">
             <summary>
-              <h3>Come funziona il dog sitting?</h3><span class="faq__icon" aria-hidden="true"></span>
+              <h3 class="text-lines" data-delay="0.16">Come funziona il dog sitting?</h3><span class="faq__icon" aria-hidden="true"></span>
             </summary>
             <p>Su prenotazione, con supplemento e secondo disponibilità. Si tratta di un servizio di supervisione: si
               garantisce la presenza della host in struttura durante la vostra assenza. In alternativa sapremo indicarvi
               una struttura di asilo diurno con piscina e attività cinofile a poca distanza.</p>
           </details>
-          <details class="faq__item reveal" name="faq">
+          <details class="faq__item" name="faq">
             <summary>
-              <h3>Posso lasciare il cane da solo in casa?</h3><span class="faq__icon" aria-hidden="true"></span>
+              <h3 class="text-lines" data-delay="0.24">Posso lasciare il cane da solo in casa?</h3><span class="faq__icon" aria-hidden="true"></span>
             </summary>
             <p>Il cane può rimanere in casa solamente se in Kennel (eventualmente disponibile in struttura). I nostri
               spazi esterni sono stati progettati per garantire il massimo comfort e sicurezza al vostro cane, con
               ombra, patio e giardino. Tutto recintato e a prova di zampa!</p>
           </details>
-          <details class="faq__item reveal" name="faq">
+          <details class="faq__item" name="faq">
             <summary>
-              <h3>Il cane può salire su divano e letti?</h3><span class="faq__icon" aria-hidden="true"></span>
+              <h3 class="text-lines" data-delay="0.32">Il cane può salire su divano e letti?</h3><span class="faq__icon" aria-hidden="true"></span>
             </summary>
             <p>All'interno del Bau-haus Cerveteri i cani non hanno limiti di spazio. Per loro ci sono cuscini e
               cuscinoni oltre a una vasta gamma di copri divani in dotazione.</p>
           </details>
-          <details class="faq__item reveal" name="faq">
+          <details class="faq__item" name="faq">
             <summary>
-              <h3>Cosa succede se il cane rovina qualcosa?</h3><span class="faq__icon" aria-hidden="true"></span>
+              <h3 class="text-lines" data-delay="0.40">Cosa succede se il cane rovina qualcosa?</h3><span class="faq__icon" aria-hidden="true"></span>
             </summary>
             <p>Abbiamo cercato di creare un ambiente confortevole, ma la tempo stesso a prova di danno. Confidiamo nel
               buon senso e nel rispetto reciproco. La valutazione di eventuali danni verrà effettuata insieme all'host
@@ -968,14 +963,14 @@
     <div class="footer__inner container">
       <div class="footer__call">
         <h2 class="footer__title">Parliamone a voce</h2>
-        <a class="button" href="tel:[TELEFONO]">Chiama</a>
+        <a class="button reveal" style="--d:0.3s" href="#disponibilita">Verifica disponibilità</a>
       </div>
-      <div class="footer__column">
+      <div class="footer__column rise-list">
         <p class="eyebrow">Contatti</p>
         <a href="tel:[TELEFONO]">[TELEFONO]</a>
         <a href="https://wa.me/[NUMERO WHATSAPP]">WhatsApp · [NUMERO WHATSAPP]</a>
       </div>
-      <nav class="footer__column" aria-label="Navigazione essenziale">
+      <nav class="footer__column rise-list" data-delay="0.1" aria-label="Navigazione essenziale">
         <p class="eyebrow">Esplora</p>
         <a href="#struttura">Struttura</a>
         <a href="#servizi">Servizi</a>
@@ -984,7 +979,7 @@
         <a href="#faq">FAQ</a>
       </nav>
     </div>
-    <p class="footer__legal container">Bau-Haus Cerveteri · Campagna cerite, Cerveteri (RM) · CIN [CODICE]</p>
+    <p class="footer__legal container text-lines">Bau-Haus Cerveteri · Campagna cerite, Cerveteri (RM) · CIN [CODICE]</p>
   </footer>
 
 </body>

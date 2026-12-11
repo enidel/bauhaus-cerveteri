@@ -1,0 +1,16 @@
+BAU-HAUS CERVETERI · PALETTE (HEX)
+Avorio          #F7F8D0
+Salvia          #D9DB9C
+Crema           #FCD89D
+Oliva           #B5B777
+Oliva scuro     #51513D
+Carbon          #1B2021
+Rosso mattone   #C62F13
+Azzurro         #77ABFF   (hover #9BC0FF)
+Bianco          #FFFFFF   (solo supporto)
+
+Solo nel logo
+Rosso cuore     #F60607
+
+Solo nelle illustrazioni dei cani
+#341F08  #C7653B  #F1EAE3  #DE9D8F

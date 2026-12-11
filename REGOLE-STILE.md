@@ -7,7 +7,7 @@ I valori stanno in `assets/css/style.css`, blocchi `TOKEN`, `COLORI` e `TIPOGRAF
 
 | Ruolo | Token | Desktop (1440) | Font | Dove |
 |---|---|---|---|---|
-| H2 · titolo di sezione | `--fs-h2` | 72px (max 80) | Bowlby One SC | Servizi, Intorno a noi, Chi vi accoglie, Info utili, Disponibilità, FAQ |
+| H2 · titolo di sezione | `--fs-h2` | 72px (max 80) | Bowlby One SC | Servizi, Intorno a noi, Chi vi accoglie, Info utili, Disponibilità, FAQ, Footer |
 | H3 · titolo di card | `--fs-h3` | 36px | Bowlby One SC | card servizi, card info, Tariffe, mese del calendario |
 | H4 · etichetta forte | `--fs-h4` | 21px (max 22) | Bowlby One SC | valori delle stats, nome delle foto, distanze («15 MIN»), contatore 01 / 04 |
 | Lead · sottotitolo | `--fs-lead` | 22px | Google Sans Flex 400 | testo della hero, sottotitoli delle sezioni, domande FAQ (700) |
@@ -20,7 +20,7 @@ Pesi: paragrafi 400 · voci forti, link ed elenchi 600 · etichette e domande 70
 
 **Testi speciali** (classe ad hoc, fuori scala, consentiti solo questi):
 - titolo hero «Una vacanza nel verde a misura di zampa» → `--fs-hero`
-- «Non solo un posto per dormire» e «Parliamone a voce» → `--fs-display`
+- «Non solo un posto per dormire» → `--fs-display`
 - «Piccoli / medi / grandi» → tre grandezze crescenti (`.sizes__word--s/m/l`)
 - nomi delle tappe in «Intorno a noi» → legati alla geometria della linea
 
@@ -40,6 +40,8 @@ Perché olive, blue e red solo come superfici: olive-dark su olive (3,9:1) e su 
 Sfondi delle sezioni: `theme-light` per hero (sage), Struttura (ivory), Servizi (sage), Taglie (cream), Intorno a noi (ivory), Info utili (sage) e FAQ (ivory); `theme-dark` per Chi vi accoglie (carbon), Disponibilità (olive-dark) e Footer (carbon). Nel testo della hero «dog oriented» è in grassetto carbon (`--c-strong`), come le altre parole in evidenza nei testi.
 
 L'accento (red sugli sfondi chiari, cream sugli scuri) si usa solo per: titolo hero, distanze delle tappe, seconda riga di «Non solo un posto per dormire», icone delle dotazioni.
+
+Contorno del focus (navigazione da tastiera): carbon sui temi chiari, ivory su `theme-dark`, sempre 3px con 3px di distanza.
 
 ## 3. Come aggiungere un elemento
 

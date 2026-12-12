@@ -1,7 +1,0 @@
-.DS_Store
-reference/
-immagini-originali/
-brief.md
-.env
-.env.*
-!.env.example

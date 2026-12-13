@@ -10,6 +10,10 @@
     content="Una casa a Cerveteri pensata per cani di ogni taglia: 1.000 mq di prato recintato e piscina riservata. Mare a 15 minuti e Roma in treno.">
   <link rel="preload" href="assets/fonts/bowlby-one-sc-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+  <link rel="manifest" href="assets/img/favicon/site.webmanifest">
   <script>
     (function () {
       var d = document.documentElement;
@@ -341,8 +345,8 @@
         <img class="hero__wave" src="assets/img/onda.svg" alt="" aria-hidden="true">
         <ul class="stats theme-dark" aria-label="La casa in breve">
           <li><strong><span data-count-to="1000">1.000</span> MQ</strong><span>Giardino recintato esclusivo</span></li>
-          <li><strong>Bau-piscina</strong><span>Da giardino, uso stagionale</span></li>
-          <li><strong>No size limit</strong><span>E tutte le età</span></li>
+          <li><strong>Piscina per cani</strong><span>In giardino, d'estate</span></li>
+          <li><strong>Tutte le taglie</strong><span>Anche grandi, di ogni età</span></li>
           <li><strong>Veterinario H24</strong><span>A pochi minuti</span></li>
         </ul>
       </div>
@@ -492,8 +496,8 @@
             <li class="deck__card deck__card--1 theme-dark">
               <img class="deck__icon" src="assets/img/corredo.svg" alt="" width="245" height="197">
               <h3 class="deck__name">Corredo incluso</h3>
-              <p class="deck__text">Ciotole, cuscini, spazzole, salviette, bustine igieniche e biancheria dedicata. La
-                valigia del vostro cane è già qua.</p>
+              <p class="deck__text">La valigia del vostro cane è già qua. Ciotole, cuscini, spazzole, salviette, bustine
+                igieniche e biancheria dedicata.</p>
               <span class="deck__number">(01)</span>
             </li>
             <li class="deck__card deck__card--2 surface-red">
@@ -938,12 +942,19 @@
         <div class="faq__list">
           <details class="faq__item" name="faq" open>
             <summary>
-              <h3 class="text-lines" data-delay="0.00">Quali sono le regole per i cani?</h3><span class="faq__icon"
+              <h3 class="text-lines" data-delay="0.00">Quali cani sono ammessi?</h3><span class="faq__icon"
                 aria-hidden="true"></span>
             </summary>
-            <p>Sono ammessi cani di tutte le taglie e di tutte le età senza supplemento. Non imponiamo regole se non
-              quelle dettate dal buon senso e del rispetto per la struttura che vi ospita. All'interno del Bau-haus
-              troverete il decalogo del buon vivere.</p>
+            <p>Al Bau-Haus Cerveteri sono ammessi cani di ogni taglia ed età, anche di grossa taglia, senza supplemento.
+            </p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>
+              <h3 class="text-lines" data-delay="0.08">Quali sono le regole per i cani?</h3><span class="faq__icon"
+                aria-hidden="true"></span>
+            </summary>
+            <p>Non ci sono regole rigide, solo buon senso e del rispetto per la struttura che vi ospita: all'arrivo
+              trovate il decalogo del buon vivere.</p>
           </details>
           <details class="faq__item" name="faq">
             <summary>
@@ -975,17 +986,31 @@
               <h3 class="text-lines" data-delay="0.32">Il cane può salire su divano e letti?</h3><span class="faq__icon"
                 aria-hidden="true"></span>
             </summary>
-            <p>All'interno del Bau-haus Cerveteri i cani non hanno limiti di spazio. Per loro ci sono cuscini e
-              cuscinoni oltre a una vasta gamma di copri divani in dotazione.</p>
+            <p>Sì: in casa i cani non hanno limiti di spazio, divano e letti compresi. Per loro ci sono cuscini,
+              cuscinoni e copridivani in dotazione.</p>
           </details>
           <details class="faq__item" name="faq">
             <summary>
               <h3 class="text-lines" data-delay="0.40">Cosa succede se il cane rovina qualcosa?</h3><span
                 class="faq__icon" aria-hidden="true"></span>
             </summary>
-            <p>Abbiamo cercato di creare un ambiente confortevole, ma la tempo stesso a prova di danno. Confidiamo nel
+            <p>Abbiamo cercato di creare un ambiente confortevole, ma al tempo stesso a prova di danno. Confidiamo nel
               buon senso e nel rispetto reciproco. La valutazione di eventuali danni verrà effettuata insieme all'host
               al momento del check-out.</p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>
+              <h3 class="text-lines" data-delay="0.40">Quanti cani posso portare?</h3><span class="faq__icon"
+                aria-hidden="true"></span>
+            </summary>
+            <p>Tutti i cani che fanno parte della famiglia.</p>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>
+              <h3 class="text-lines" data-delay="0.40">Quali sono gli orari di check-in e check-out?</h3><span
+                class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <p>Il check-in dalle 12:00 alle 20:00 e il check-out alle 10.00</p>
           </details>
         </div>
       </div>
@@ -1014,7 +1039,8 @@
         <a href="#faq">FAQ</a>
       </nav>
     </div>
-    <p class="footer__legal container text-lines">Bau-Haus Cerveteri · Campagna cerite, Cerveteri (RM) · CIN [CODICE] · <a href="privacy.html">Privacy e cookie</a>
+    <p class="footer__legal container text-lines">Bau-Haus Cerveteri · Campagna cerite, Cerveteri (RM) · CIN [CODICE] ·
+      <a href="privacy.html">Privacy e cookie</a>
     </p>
   </footer>
 

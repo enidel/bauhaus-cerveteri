@@ -1,0 +1,6 @@
+# Nessuno può leggere la configurazione, il modello o la cache dal browser
+<FilesMatch "^(config|config\.esempio)\.php$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/api/cache/
+Options -Indexes

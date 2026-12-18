@@ -223,9 +223,12 @@
     var title = $('.calendar__title', cal);
     var nav = $$('.calendar__nav', cal);
     var names = ['Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno', 'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre'];
-    var y0 = parseInt(cal.getAttribute('data-year'), 10);
-    var m0 = parseInt(cal.getAttribute('data-month'), 10);
+    var note = $('.calendar__note', cal);
+    var now = new Date();
+    var y0 = now.getFullYear(), m0 = now.getMonth(), today = now.getDate();
     var offset = 0, LAST = 12;
+    var busyDays = null; // null finché il calendario non è caricato
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
     function render() {
       var year = y0 + Math.floor((m0 + offset) / 12);
       var month = (m0 + offset) % 12;
@@ -239,10 +242,13 @@
         frag.appendChild(e);
       }
       for (var d = 1; d <= count; d++) {
-        var busy = (first + d - 1) % 7 >= 4 && d >= 6 && d <= 28;
+        var past = offset === 0 && d < today;
+        var busy = !past && busyDays !== null && busyDays[year + '-' + pad(month + 1) + '-' + pad(d)] === true;
+        var state = past ? 'past' : busyDays === null ? 'unknown' : busy ? 'busy' : 'free';
+        var label = { past: 'passato', unknown: 'disponibilità da verificare', busy: 'occupato', free: 'libero' }[state];
         var day = document.createElement('span');
-        day.className = 'calendar__day calendar__day--' + (busy ? 'busy' : 'free');
-        day.setAttribute('aria-label', d + ' ' + names[month].toLowerCase() + ', ' + (busy ? 'occupato' : 'libero'));
+        day.className = 'calendar__day calendar__day--' + state;
+        day.setAttribute('aria-label', d + ' ' + names[month].toLowerCase() + ', ' + label);
         day.textContent = d;
         frag.appendChild(day);
       }
@@ -255,6 +261,17 @@
     nav[0].addEventListener('click', function () { if (offset > 0) { offset--; render(); } });
     nav[1].addEventListener('click', function () { if (offset < LAST) { offset++; render(); } });
     render();
+    fetch(cal.getAttribute('data-source'), { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (data) {
+        if (!data || !Array.isArray(data.busy)) throw new Error('dati');
+        busyDays = {};
+        data.busy.forEach(function (k) { busyDays[k] = true; });
+        render();
+      })
+      .catch(function () {
+        if (note) note.textContent = 'Calendario non disponibile al momento: chiamaci o scrivici per conoscere le date libere.';
+      });
   })();
 
   /* SCROLL */

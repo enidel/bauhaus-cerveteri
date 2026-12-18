@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="{{_lang}}">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>{{meta.title}}</title>
+  <meta name="description"
+    content="{{meta.description}}">
+  <link rel="preload" href="assets/fonts/bowlby-one-sc-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+  <link rel="manifest" href="assets/img/favicon/site.webmanifest">
+  <style>
+    .legal-top {
+      padding-block: 24px;
+    }
+
+    .legal-top__bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .legal {
+      padding-block: 32px var(--section);
+    }
+
+    .legal__inner {
+      max-width: 46rem;
+    }
+
+    .legal h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.25rem, 6vw, 4rem);
+      line-height: 0.95;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+
+    .legal__date {
+      margin-top: 12px;
+      font-size: var(--fs-small);
+      color: var(--olive-dark);
+    }
+
+    .legal__lead {
+      margin-top: 24px;
+      font-size: var(--fs-lead);
+    }
+
+    .legal h2 {
+      margin-top: 48px;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: var(--fs-h4);
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+
+    .legal h3 {
+      margin-top: 24px;
+      font-size: 1.0625rem;
+      font-weight: 700;
+    }
+
+    .legal p,
+    .legal ul {
+      margin-top: 12px;
+    }
+
+    .legal ul {
+      list-style: disc;
+      padding-left: 1.25em;
+    }
+
+    .legal li+li {
+      margin-top: 6px;
+    }
+
+    .legal a {
+      text-underline-offset: 3px;
+    }
+
+    .legal-foot {
+      padding-block: 24px;
+      background: var(--carbon);
+      color: var(--ivory);
+      font-size: var(--fs-small);
+    }
+  </style>
+  {{_head_lingue}}
+</head>
+
+<body>
+  <header class="legal-top">
+    <div class="legal-top__bar container">
+      <a href="index.html" aria-label="{{header.a@aria-label}}">
+        <img src="assets/img/logo.svg" alt="{{header.img@alt}}" width="197" height="29">
+      </a>
+      <a class="button button--small" href="index.html">{{header.button}}</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="legal__inner container">
+      <h1>{{privacy.h1}}</h1>
+      <p class="legal__date">{{privacy.legal__date}}</p>
+      <p class="legal__lead">{{privacy.legal__lead}}</p>
+
+      <h2>{{privacy.h2}}</h2>
+      <p>{{privacy.p}}</p>
+      <p>{{privacy.p-2}}</p>
+
+      <h2>{{privacy.h2-2}}</h2>
+
+      <h3>{{privacy.h3}}</h3>
+      <p>{{privacy.p-3}}</p>
+      <ul>
+        <li>{{privacy.li}}</li>
+        <li>{{privacy.li-2}}</li>
+        <li>{{privacy.li-3}}</li>
+      </ul>
+      <p>{{privacy.p-4}}</p>
+
+      <h3>{{privacy.h3-2}}</h3>
+      <p>{{privacy.p-5}}</p>
+      <ul>
+        <li>{{privacy.li-4}}</li>
+        <li>{{privacy.li-5}}</li>
+        <li>{{privacy.li-6}}</li>
+      </ul>
+      <p>{{privacy.p-6}}</p>
+
+      <h3>{{privacy.h3-3}}</h3>
+      <p>{{privacy.p-7}}</p>
+
+      <h2>{{privacy.h2-3}}</h2>
+      <p>{{privacy.p-8}}</p>
+
+      <h2>{{privacy.h2-4}}</h2>
+      <ul>
+        <li>{{privacy.li-7}}</li>
+        <li>{{privacy.li-8}}</li>
+        <li>{{privacy.li-9}}</li>
+      </ul>
+      <p>{{privacy.p-9}}</p>
+
+      <h2>{{privacy.h2-5}}</h2>
+      <p>{{privacy.p-10}}</p>
+      <p>{{privacy.p-11}}</p>
+      <p>{{privacy.p-12}}</p>
+      <p>{{privacy.p-13}}</p>
+
+      <h2>{{privacy.h2-6}}</h2>
+      <p>{{privacy.p-14}}</p>
+      <ul>
+        <li>{{privacy.li-10}}</li>
+        <li>{{privacy.li-11}}</li>
+        <li>{{privacy.li-12}}</li>
+        <li>{{privacy.li-13}}</li>
+        <li>{{privacy.li-14}}</li>
+      </ul>
+      <p>{{privacy.p-15}}</p>
+      <p>{{privacy.p-16}}</p>
+
+      <h2>{{privacy.h2-7}}</h2>
+      <p>{{privacy.p-17}}
+      </p>
+    </div>
+  </main>
+
+  <footer class="legal-foot">
+    <p class="container">{{footer.container}}</p>
+  </footer>
+</body>
+
+</html>

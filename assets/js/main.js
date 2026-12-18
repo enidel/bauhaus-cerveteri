@@ -9,6 +9,20 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
+  /* TESTI DELLO SCRIPT, nelle due lingue della pagina */
+  var EN = root.lang === 'en';
+  var T = EN ? {
+    menuOpen: 'Open the menu', menuClose: 'Close the menu', thousands: ',',
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    days: { past: 'past', unknown: 'availability to be confirmed', busy: 'booked', free: 'available' },
+    calendarError: 'Calendar unavailable right now: call or message us to find out which dates are free.'
+  } : {
+    menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', thousands: '.',
+    months: ['Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno', 'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre'],
+    days: { past: 'passato', unknown: 'disponibilità da verificare', busy: 'occupato', free: 'libero' },
+    calendarError: 'Calendario non disponibile al momento: chiamaci o scrivici per conoscere le date libere.'
+  };
+
   /* HEADER */
   var header = $('.header');
   var toggle = $('.header__toggle');
@@ -16,7 +30,7 @@
   function setMenu(open) {
     menu.hidden = !open;
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
+    toggle.setAttribute('aria-label', open ? T.menuClose : T.menuOpen);
   }
   toggle.addEventListener('click', function () { setMenu(menu.hidden); });
   $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
@@ -31,13 +45,6 @@
   } else {
     header.classList.add('header--past-hero');
   }
-
-  $$('.lang').forEach(function (group) {
-    var buttons = $$('button', group);
-    buttons.forEach(function (b) {
-      b.addEventListener('click', function () { buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); });
-    });
-  });
 
   /* COMPARSE */
   function onVisible(els, cb, options) {
@@ -140,7 +147,7 @@
 
   onVisible($$('[data-count-to]'), function (el) {
     var to = parseInt(el.getAttribute('data-count-to'), 10);
-    var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+    var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, T.thousands); };
     if (!MOTION) { el.textContent = fmt(to); return; }
     var t0 = null;
     (function tick(now) {
@@ -222,7 +229,7 @@
     var grid = $('.calendar__grid', cal);
     var title = $('.calendar__title', cal);
     var nav = $$('.calendar__nav', cal);
-    var names = ['Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno', 'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre'];
+    var names = T.months;
     var note = $('.calendar__note', cal);
     var now = new Date();
     var y0 = now.getFullYear(), m0 = now.getMonth(), today = now.getDate();
@@ -245,10 +252,10 @@
         var past = offset === 0 && d < today;
         var busy = !past && busyDays !== null && busyDays[year + '-' + pad(month + 1) + '-' + pad(d)] === true;
         var state = past ? 'past' : busyDays === null ? 'unknown' : busy ? 'busy' : 'free';
-        var label = { past: 'passato', unknown: 'disponibilità da verificare', busy: 'occupato', free: 'libero' }[state];
+        var label = T.days[state];
         var day = document.createElement('span');
         day.className = 'calendar__day calendar__day--' + state;
-        day.setAttribute('aria-label', d + ' ' + names[month].toLowerCase() + ', ' + label);
+        day.setAttribute('aria-label', EN ? names[month] + ' ' + d + ', ' + label : d + ' ' + names[month].toLowerCase() + ', ' + label);
         day.textContent = d;
         frag.appendChild(day);
       }
@@ -270,7 +277,7 @@
         render();
       })
       .catch(function () {
-        if (note) note.textContent = 'Calendario non disponibile al momento: chiamaci o scrivici per conoscere le date libere.';
+        if (note) note.textContent = T.calendarError;
       });
   })();
 
